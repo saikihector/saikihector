@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:7F3FBF&height=200&section=header&text=Olá,%20eu%20sou%20Hector%20Saiki&fontColor=fff">
 
-Sou desenvolvedor Frontend <br><br>
+Me chamo Hector Saiki, tenho 18 anos, cursando Desenvolvimento de Software Multimplataforma (DSM) na FATEC.
 Fundador da HKSYS <br>
 [HKSYS - Instagram](https://www.instagram.com/hksys.dev/)
 
@@ -25,15 +25,5 @@ HTML · CSS · JavaScript · Python
 <a href="https://carbonari-lake.vercel.app">Carbonari</a> <p>
 <a href="https://hksys.vercel.app/">HKSYS</a> <p>
 <a href="https://dogschool.onrender.com/">DogSchool</a>
-
----
-
-## 📫 Contato
-
-Linkedin: https://www.linkedin.com/in/hector-saiki-8a788626a <br><br>
-Email: saikihector@gmail.com
-
----
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F3FBF:0D1117,100&height=200&section=footer">
