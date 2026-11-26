@@ -20,7 +20,6 @@ HTML · CSS · JavaScript · Python
 
 <a href="https://atelierpianovox.com">Atelier PianoVox</a> <p>
 <a href="https://carbonari-lake.vercel.app">Carbonari</a> <p>
-<a href="https://hksys.vercel.app/">HKSYS</a> <p>
 <a href="https://dogschool.onrender.com/">DogSchool</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F3FBF:0D1117,100&height=200&section=footer">
