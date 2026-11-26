@@ -4,9 +4,6 @@ Me chamo Hector Saiki, tenho 18 anos, cursando Desenvolvimento de Software Multi
 Fundador da HKSYS <br>
 [Visite minha marca](https://www.instagram.com/hksys.dev/)
 
-
----
-
 ## ⚡ Tech Stack
 
 HTML · CSS · JavaScript · Python
