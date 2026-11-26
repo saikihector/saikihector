@@ -1,8 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:7F3FBF&height=200&section=header&text=Olá,%20eu%20sou%20Hector%20Saiki&fontColor=fff">
 
-Me chamo Hector Saiki, tenho 18 anos, cursando Desenvolvimento de Software Multimplataforma (DSM) na FATEC.
+Me chamo Hector Saiki, tenho 18 anos, cursando Desenvolvimento de Software Multimplataforma (DSM) na FATEC. <br>
 Fundador da HKSYS <br>
-[HKSYS - Instagram](https://www.instagram.com/hksys.dev/)
+[Visite minha marca](https://www.instagram.com/hksys.dev/)
 
 
 ---
